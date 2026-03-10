@@ -8,14 +8,18 @@ on:
 
 jobs:
   build:
-
     runs-on: ubuntu-latest
 
     steps:
     - uses: actions/checkout@v4
-    
+      with:
+        submodules: recursive
+
+    - name: compile nob
+      run: cc -o nob nob.c
+
     - name: build
-      run: cc -o nob nob.c && ./nob
-      
+      run: ./nob
+
     - name: test
       run: ./nob test
