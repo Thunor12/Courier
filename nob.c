@@ -1,9 +1,6 @@
 #define NOB_IMPLEMENTATION
-#include "nob.h"
+#include "third_party/nob.h/nob.h"
 #include "nob_config.h"
-
-// TODO use procs for parallel builds
-Nob_Procs Procs;
 
 const char *tests[] = {
     TEST_DIR "/test_queue_basic.c", //
